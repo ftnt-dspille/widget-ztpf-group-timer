@@ -2,7 +2,7 @@
   "name": "ztpGroupTimer",
   "title": "ZTPF Group Timer",
   "subTitle": "A live count-up clock for one ZTPF run group.",
-  "version": "1.0.4",
+  "version": "1.0.7",
   "published_date": 1748908800,
   "releaseNotes": "Initial scaffold.",
   "development": true,
