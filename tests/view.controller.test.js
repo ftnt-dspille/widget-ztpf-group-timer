@@ -18,7 +18,7 @@ window.ztpGroupTimer = require("../widget/widgetAssets/js/ztpGroupTimer.js");
 angular.module("cybersponse", []); // eslint-disable-line no-undef
 require("../widget/view.controller.js");
 
-const CTRL_NAME = "ztpGroupTimer103DevCtrl";
+const CTRL_NAME = "ztpGroupTimer104DevCtrl";
 const ngModule = window.angular.mock.module; // eslint-disable-line no-undef
 const ngInject = window.angular.mock.inject; // eslint-disable-line no-undef
 
